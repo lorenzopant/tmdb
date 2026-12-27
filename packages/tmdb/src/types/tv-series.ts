@@ -419,6 +419,18 @@ export type TVSeriesListItem = {
 	name: string;
 	/** Path to the list's poster image on the TMDB CDN. Combine with a base URL to get the full image path. */
 	poster_path?: string;
+	/** Average rating across all rated items in the list. */
+	average_rating: number;
+	/** Path to the list's backdrop image on the TMDB CDN. Absent when the list has no backdrop. */
+	backdrop_path?: string;
+	/** Whether the list is publicly visible. */
+	public: boolean;
+	/** Total combined revenue of all items in the list. */
+	revenue: number;
+	/** Total combined runtime of all items in the list (minutes). */
+	runtime: number;
+	/** ISO 8601 timestamp of the last update to the list (e.g. `"2026-12-27T06:28:14Z"`). */
+	updated_at: string;
 };
 
 // MARK: Reccomendations
