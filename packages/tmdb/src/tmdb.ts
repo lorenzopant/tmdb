@@ -123,6 +123,7 @@ export class TMDB {
 		this.accessToken = accessToken;
 		this.options = options;
 		this.client = new ApiClient(accessToken, {
+			apiBaseUrl: options.apiBaseUrl,
 			logger: options.logger,
 			deduplication: options.deduplication,
 			images: options.images,
