@@ -92,6 +92,12 @@ export type ResponseErrorInterceptor = (error: TMDBError) => void | Promise<void
 
 export type TMDBOptions = {
 	/**
+	 * Custom TMDB API base URL.
+	 * Defaults to https://api.themoviedb.org.
+	 * Useful when routing API requests through an alternative hostname.
+	 */
+	apiBaseUrl?: string;
+	/**
 	 * The language to use for requests (ISO 639-1 code)
 	 * This provides localization and translated data.
 	 */
